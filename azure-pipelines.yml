@@ -19,10 +19,10 @@ variables:
   tag: '$(Build.BuildId)'
 
 stages:
-  - stage: build stage
+  - stage: buildstage
     displayName: this is build and push image to acr stage
     jobs:
-      - job: build job 
+      - job: buildjob 
         displayName: this is build and push image to acr job
         steps:
            - task: Docker@2
